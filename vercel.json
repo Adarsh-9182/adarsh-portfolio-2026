@@ -2,6 +2,16 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/work",
+      "destination": "https://adarsh-portfolio-next.vercel.app/work"
+    },
+    {
+      "source": "/work/:path*",
+      "destination": "https://adarsh-portfolio-next.vercel.app/work/:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
