@@ -248,23 +248,22 @@ h1 .sig{color:var(--sig)}
 .chip .ar{color:var(--subtle);font-size:10px}
 .chip:hover .ar{color:var(--sig)}
 
-.work-link{margin-top:18px}
+.work-link{margin-top:20px}
 .work-cta{
-  display:inline-flex;align-items:center;justify-content:center;gap:18px;
-  max-width:100%;min-height:52px;padding:9px 11px 9px 21px;
-  border:1px solid #21704c;border-radius:999px;
-  background:linear-gradient(135deg,#18573e,#123a2d 75%);
-  color:#fff;font-family:var(--sans);font-size:17px;font-weight:600;line-height:1.2;
-  box-shadow:0 5px 16px #08372035,inset 0 1px #ffffff32;
-  transition:background .2s,box-shadow .2s;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:156px;max-width:100%;min-height:48px;padding:10px 24px;
+  border:1px solid transparent;border-radius:10px;
+  background:var(--fg);color:var(--bg);
+  font-family:var(--sans);font-size:16px;font-weight:600;line-height:1.35;
+  box-shadow:0 2px 4px #0002,inset 0 1px #ffffff20;
+  transition:background .16s,box-shadow .16s,transform .16s;
 }
-.work-cta span{
-  display:grid;place-items:center;width:32px;height:32px;border-radius:50%;
-  background:#ffffff22;font-size:20px;line-height:1;
+.work-cta:hover{
+  background:color-mix(in srgb,var(--fg) 90%,var(--bg));
+  box-shadow:0 4px 10px #0003,inset 0 1px #ffffff20;
 }
-.work-cta:hover{background:#216344;box-shadow:0 7px 20px #08372055}
+.work-cta:active{transform:translateY(1px);box-shadow:0 1px 2px #0002}
 .work-cta:focus-visible{outline:2px solid var(--sig);outline-offset:4px}
-
 
 .note{
   margin-top:30px;padding-left:14px;border-left:2px solid var(--border);
@@ -545,9 +544,7 @@ footer .in{
       <p class="line"><span class="prompt">$</span> uptime</p>
       <p class="uptime" id="uptime" aria-label="Age since birth"><span class="dim">…</span></p>
       <p class="work-link">
-        <a class="work-cta" href="/work">
-          Visit for work <span aria-hidden="true">&rarr;</span>
-        </a>
+        <a class="work-cta" href="/work">Visit for work</a>
       </p>
 
       <p class="line" style="margin-top:26px"><span class="prompt">$</span> whoami</p>
